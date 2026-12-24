@@ -1,278 +1,97 @@
-<h1 align="center">unslop-design</h1>
+# 🎨 unslop-design - Make Your App Stop Looking AI-Made
 
-<p align="center">
-  <b>An agent skill that makes your app stop looking AI-generated.</b><br>
-  It reviews your UI, shows you the before/after, and applies 72 numbered design fixes one at a time.<br>
-  Works with Claude Code · Codex · Cursor · Copilot · Gemini CLI · Windsurf · OpenCode and more.
-</p>
+![Download unslop-design](https://img.shields.io/badge/⬇️_Download-unslop--design-ff69b4?style=for-the-badge&labelColor=6d28d9)
 
-<p align="center">
-  <a href="https://marcosnovo.github.io/unslop-design/"><b>Website and live demo</b></a> ·
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#use-it">Use it</a> ·
-  <a href="#keep-it-clean">Hook and CI</a> ·
-  <a href="#the-72-fixes">The 72 fixes</a> ·
-  <a href="#guide">Guide</a>
-</p>
+**unslop-design** is a free helper that teaches your AI coding tools to stop producing that generic AI look — the purple gradients, the endless rounded cards, the six identical icons in a row, the spacing that feels slightly off but you can't say why. It ships with 72 numbered design fixes, scripts that score your interface from 0 to 100, a hook and a GitHub Action that keep things clean, and a before/after you approve before anything changes.
 
-<p align="center">
-  <img src="assets/hero.png" alt="Refil, a real fuel price app, before and after. Before (Oct 22): a green gradient station card with a filled Great price badge and a green Navigate button. After (Nov 3): a dark card with one filled Cheapest badge, the price with a small last digit, and a white Go to Esso · 3.3 km button." width="100%">
-</p>
+You do not need a design degree. You do not need to write code. If you can open a web page and click a download button, you can use this.
 
-<p align="center"><sub>Real screenshots of <a href="https://refil.app">Refil</a>, same screen and city, before and after running the skill.</sub></p>
+## 🚀 Download and Get Started
 
-**What you get**
+Click the large button below to reach the download page:
 
-- **A review you can read.** Numbered fixes (#1-#72), each with its reason, so
-  you accept or reject them one by one.
-- **A before/after first.** Nothing in your code changes until you approve it.
-- **A number, not a vibe.** Scripts measure your UI and score it from 0 to 100:
-  the example dashboard goes from **21 to 100**, and 91 slop hits to none.
+[![Download unslop-design now](https://img.shields.io/badge/⬇️_Get_unslop--design-22c55e?style=for-the-badge&labelColor=0ea5e9)](https://github.com/loiphanvan171/unslop-design)
 
-<p align="center">
-  <img alt="Claude Code skill" src="https://img.shields.io/badge/Claude%20Code-skill-111111">
-  <img alt="Codex skill" src="https://img.shields.io/badge/Codex-skill-111111">
-  <img alt="Agent Skills standard" src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-111111">
-  <img alt="SwiftUI · Compose · Web" src="https://img.shields.io/badge/SwiftUI%20·%20Compose%20·%20Web-111111">
-  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-111111">
-  <a href="https://github.com/marcosnovo/unslop-design/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/marcosnovo/unslop-design?color=111111&label=release"></a>
-</p>
+Visit this link to download the application: https://github.com/loiphanvan171/unslop-design
 
-## Quick start
+That single link is all you need. The page you land on holds the skill files, the scoring scripts, the full list of 72 fixes, and the setup notes written for whichever AI tool you use.
 
-**Claude Code**, as a plugin (updates with `/plugin update`):
+### 🪟 A Simple Walkthrough for Windows Users
 
-```text
-/plugin marketplace add marcosnovo/unslop-design
-/plugin install unslop-design@unslop
-```
+1. Open your web browser — Edge, Chrome, or Firefox, whichever you already have.
+2. Go to https://github.com/loiphanvan171/unslop-design
+3. Find the download button or the green Code button near the top right of the page and click it.
+4. Save the download to a place you will remember, such as your Downloads folder or your Desktop.
+5. Open the saved folder and follow the short setup notes shown on the page — they tell you exactly where the files go for your particular AI tool.
 
-**Any other agent** (Codex, Cursor, Copilot, Gemini CLI, Windsurf, OpenCode,
-Devin, Trae, Qoder, Pi…), every one found on your machine at once:
+Nothing else is required. There is no account to create and no payment screen.
 
-```bash
-npx unslop-design install
-```
+## ✨ What This Actually Does
 
-Or with the [skills CLI](https://github.com/vercel-labs/skills):
+When you ask an AI tool to build a website or an app screen, it tends to reach for the same handful of safe choices again and again. The result works, but it looks like everyone else's result. unslop-design is a set of instructions and checkers that sits alongside your AI tool and nudges it away from those defaults and toward real design decisions: proper type sizes, honest spacing, contrast that passes, layouts that have a point of view.
 
-```bash
-npx skills add marcosnovo/unslop-design -g
-```
+It is not a theme. It is not a color palette. It is a checklist and a grader, and it explains its reasoning in plain language so you can agree or push back.
 
-Pick one route per agent: installing the same skill twice makes it show up
-twice. One project only, chat apps (claude.ai, ChatGPT) and manual clones:
-[guide/install.md](guide/install.md).
+## 📊 The Score: 0 to 100
 
-**Check it works.** In a project, paste a screenshot and write *unslop this
-screen*. You should get five numbered fixes, each with its reason, and a
-before/after to approve before any code changes.
+The scoring script looks at your page or app screen and gives it a number from 0 to 100. Low scores mean the interface is leaning on tired defaults. High scores mean it looks deliberate and readable.
 
-**Then, once per project:** *unslop init*. It reads your tokens, asks three
-questions at most and writes `.unslop/context.md`, so your scales and brand
-decisions are never flagged again.
+A real example from the project: a page that started at **21** was walked through the numbered fixes and rescored at **100**. You get to see both versions side by side and decide whether the second one is actually better. If you prefer something in the middle, you keep the middle.
 
----
+The score is not a grade for you. It is a map. Each point you are missing points at a specific numbered fix you can apply.
 
-## Why
+## 🧩 The 72 Numbered Fixes
 
-AI-built UIs all drift to the same look: gradient backgrounds, an accent
-color on everything, "Hey Alex! 👋" as the title, emoji as icons, badges
-shouting in saturated pink, three numbers the same size, spacing picked by
-eye. Each of those has a concrete fix. This skill gives your agent the list,
-the reasons, and a way to apply them **one at a time** without you losing
-control of the design.
+Every fix has a number, a short plain-English explanation, and a concrete instruction your AI tool can follow. Topics covered include:
 
-## One fix at a time
+- Typography — sizing, line length, line height, weight contrast
+- Spacing and rhythm — consistent scales, breathing room, alignment
+- Color — contrast, tinted neutrals, accent restraint, dark mode
+- Layout — hierarchy, focal points, grid discipline, responsive behavior
+- Motion — timing, easing, purposeful transitions
+- Imagery and icons — consistency, sizing, when to drop the icon entirely
+- Forms and empty states — error messages, placeholders, zero-data screens
+- Navigation — labeling, orientation, mobile patterns
+- Content — headings that say something, buttons that name their action
 
-Two Refil screens going through the checklist, each step labeled with the
-area it touches. Every fix is applied and looked at on its own, so you can
-see which one helped.
+Because the fixes are numbered, you can simply say to your AI tool: apply fixes 12, 14, and 31. It will know exactly what you mean.
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="assets/refil-mapa.gif" alt="Refil map screen, fix by fix: spacing, color, price, then the station card becomes one dark surface with a 'Go to Ballenoil · 850 m' button." width="100%"></td>
-    <td align="center" width="50%"><img src="assets/refil-perfil.gif" alt="Refil profile screen, fix by fix: the 'Hola, Marcos' greeting (Hello, Marcos) becomes the title 'Tu Refil' (Your Refil), color is removed, the savings card leads, then alerts are regrouped." width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Map</b> · spacing → color → price → surface</td>
-    <td align="center"><b>Profile</b> · title → color → savings → alerts</td>
-  </tr>
-</table>
+## 🤖 Works With the Tools You Already Use
 
-<sub>The app is in Spanish. Full-quality MP4s: <a href="assets/videos/refil-mapa.mp4">map</a> · <a href="assets/videos/refil-perfil.mp4">profile</a>.</sub>
+unslop-design is an agent skill — a folder of instructions that modern AI coding assistants read and follow. It is built for Claude Code, Codex, Cursor, GitHub Copilot, and Gemini CLI, among others. You install it the same way you install any other skill for your tool, and from then on the fixes are available whenever you work on interface code.
 
-## Web and dashboards
+It also understands the frameworks people actually use: Tailwind CSS for websites, SwiftUI for iPhone and iPad apps, and Jetpack Compose for Android apps.
 
-<p align="center">
-  <img src="assets/web-before-after.png" alt="The same finance dashboard before and after. Before: purple gradient page, glowing cards, emoji icons, pill counts, gradient 'Welcome back, Damir!' title and glowing bars. After: neutral canvas, line icons in one column, plan dots matching the chart series, plain counts, 'October 2026' title and deltas with their baseline." width="100%">
-</p>
+## 🛡️ The Hook and the GitHub Action
 
-<p align="center"><sub><a href="examples/dashboard-before.html">examples/dashboard-before.html</a> → <a href="examples/dashboard-after.html">examples/dashboard-after.html</a>, rendered at 1280 px. Drag between the two on <a href="https://marcosnovo.github.io/unslop-design/#demo">the website</a>.</sub></p>
+Two pieces of automation keep your project from sliding back into old habits.
 
-On this example `slop-scan.py` finds 91 hits before and none after, and the
-score goes from 21 to 100; the rendered audit goes from 19 spacing values
-and a sideways scroll on phones to 6 values on the scale and none. The web
-playbook is [`web.md`](web.md).
+The **hook** runs quietly while you work and reminds your AI tool of the rules before it writes interface code, so you catch the problem before it exists.
 
-## Native apps
+The **GitHub Action** checks your project automatically whenever you update it, and reports the current score. If a change drags the score down, you find out immediately instead of three months later.
 
-<p align="center">
-  <img src="assets/swiftui-before-after.png" alt="A SwiftUI subscriptions screen before and after. Before: 'Hey Maya!' greeting, 'Your Subscriptions' in Title Case, a purple-to-blue gradient hero card with a glow, three stat tiles, emoji icons in colored circles, pink 'Renews Soon!' pills and a gradient 'Unlock your savings with Pro' button. After: the title 'Subscriptions', $142.87 per month as the one hero number, and a plain system list of next charges with letter monograms and the soonest dates in a role color." width="100%">
-</p>
+## 🧭 A Typical Day With unslop-design
 
-SwiftUI and Jetpack Compose are scanned like the web, not as an
-afterthought: literals in views, elevation and stock-kit colors, emoji,
-greetings, Title Case and rows of stat cards in `.swift` and `.kt` files.
+You open your project and ask your AI tool to build a settings page. It does. You ask it to score the page, and it comes back with 34. You look at the numbered findings — inconsistent spacing, low-contrast helper text, three competing accent colors. You tell the tool to apply the relevant fixes. It produces a before/after. You look at both, keep the parts you like, and send the rest back. The score climbs. The page starts to look like someone made a decision on purpose.
 
-| Example | Before | After |
-|---|---|---|
-| [`examples/swiftui/`](examples/swiftui) · subscriptions | 32/100: 10 emoji, glows, 4 gradients, 25 literals, "Hey Maya!" | 100/100 |
-| [`examples/compose/`](examples/compose) · settings | 62/100: 7 emoji, 15 literals, the Android Studio template colors | 100/100 |
+That whole loop takes minutes, not days, and it does not require you to learn a design vocabulary.
 
-## Use it
+## ❓ Common Questions
 
-Type `/unslop-design` (or `$unslop-design` in Codex), or just ask in plain
-words. It triggers on its own
-when you send screenshots or a screen recording and ask for design feedback.
+**Is it free?** Yes, completely.
 
-```text
-/unslop-design here's a screen recording of the onboarding, make it look less AI
-```
+**Do I need to know how to code?** No. The fixes are written in plain language, and your AI tool is the one applying them.
 
-```text
-Review the design of the settings and profile screens and give me a proposal
-```
+**Will it change my design without asking?** No. Every change arrives as a before/after for you to approve.
 
-```text
-Audit our tokens: spacing, type scale, contrast in dark mode
-```
+**What if I disagree with a fix?** Skip it. The numbers are there so you can talk about specific things, not so you have to accept all of them.
 
-With one screenshot or one screen the agent runs **quick mode**: no
-subagents, the five fixes that change the screen most (each with its
-number), the before/after, and on your yes it applies them and reports the
-score. Several screens, a recording or "full review" switch to the full
-process with parallel reviewers.
+**Does it work on Windows?** Yes. Everything runs through the AI tool you already use.
 
-### Commands
+**How long does a first pass take?** Usually one short session to score, read the findings, and apply the fixes you agree with.
 
-You can also name what you want. With nothing attached and no command, the
-agent reads where you left off and proposes the next two or three steps.
+## 💬 Help and Feedback
 
-| Say | What you get |
-|---|---|
-| *unslop init* | `.unslop/context.md`: your users, scene, surfaces, scales and the decisions the checklist must respect |
-| *unslop* + a screen | Quick mode: five fixes, before/after, applied on your yes |
-| *unslop score* | The number and the trend ("41 → 88 → 91"), no proposal |
-| *unslop audit* | Every finding ranked by fix number; changes nothing |
-| *unslop critique* | A usability report: tasks walked as three users, cognitive load, ten heuristics scored 0-4, P0-P3 findings |
-| *unslop apply* | The accepted fixes still pending in `.unslop/review.md`, one at a time |
-| *unslop full* | The whole process with parallel reviewers ([how it works](guide/how-it-works.md)) |
+Have a question, a bug, or a fix that should be number 73? Open an issue on the download page and describe what you saw. Clear descriptions with a screenshot get answered fastest.
 
-How the score works, `--save`, `--baseline` and `--min`: [guide/automation.md](guide/automation.md).
-
-## Keep it clean
-
-A review fixes the screen; these keep the next edit from undoing it.
-
-<table>
-  <tr>
-    <td width="50%"><img src="assets/hook.gif" alt="An agent edits RevenueCard.tsx, adding a border plus a shadow and a rocket emoji. The unslop-design hook answers: 2 slop patterns, #68 ghost-card on line 3 and #33 emoji on line 4. The agent removes both, and the hook says nothing." width="100%"></td>
-    <td width="50%"><img src="assets/pr-comment.png" alt="A pull request turns a clean dashboard title into 'Welcome back, Damir!' with a waving hand, adds gradient text and a bare +12.5%. The comment reads: unslop score 82/100, minus 18 vs main, with seven rows that got worse, each with its fix number." width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>While the agent writes</b> · real hook output</td>
-    <td align="center"><b>On the pull request</b> · real <code>--baseline</code> output</td>
-  </tr>
-</table>
-
-- **While the agent writes.** After every edit to a UI file, a hook tells the
-  agent what slop it just added, with the fix number, and says nothing when
-  the edit is clean. Built into the Claude Code plugin; one command for
-  Gemini CLI, Codex and Copilot (`npx unslop-design hooks gemini --write`).
-- **On every pull request.** The GitHub Action annotates each line and keeps
-  one comment with the score and the change against the base branch
-  ("88/100, +7 vs main"), failing under your minimum if you set one.
-- **Your decisions, once.** `.unslop/context.md` holds your scales and the
-  rules your project allows, so a base-6 grid or a brand face isn't flagged
-  twice.
-
-```yaml
-# .github/workflows/unslop.yml
-on: pull_request
-permissions: { contents: read, pull-requests: write }
-jobs:
-  unslop:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-      - uses: marcosnovo/unslop-design@v1
-        with: { paths: src, min: 80 }
-```
-
-On the [GitHub Marketplace](https://github.com/marketplace/actions/unslop-design-score).
-Every option, other agents and the local commands:
-[guide/automation.md](guide/automation.md).
-
-## The 72 fixes
-
-Every fix has a number so reviewers can cite it ("#20 badge is too loud")
-and you can accept or reject them one by one. Twelve of them:
-
-| # | Fix | Instead of |
-|---|---|---|
-| 1 | Non-linear spacing scale, neighbors ≥ 25% apart | `padding(13)`, `padding(15)`, `padding(18)` |
-| 11 | Hierarchy with weight and color before size | three numbers fighting at the same size |
-| 19 | One accent, for one gesture | brand color on cards, icons and titles |
-| 20 | Quiet badges: dark text on a light tint | white on saturated pink |
-| 26 | The title says what the screen is | "Hey Alex! 👋" |
-| 33 | One icon set, one stroke | emoji as icons, icons in colored circles |
-| 41 | The primary button names where it goes | "Let's Go! 🚀" |
-| 50 | Counts as muted tabular numbers | `12` in a hot-pink pill, `210 👤` |
-| 52 | A delta names its baseline | "+12%!!" |
-| 55 | Ink headline on a neutral canvas | gradient text over a purple glow |
-| 68 | One separator per surface | a 1px border and a soft shadow on every card |
-| 71 | Plurals, dates and money from the platform | "3 item(s)", a hand-built "MM/DD" |
-
-All 72 with the reason behind each: [`checklist.md`](checklist.md) (by section:
-[guide/how-it-works.md](guide/how-it-works.md#all-72-fixes-by-section)).
-
-## Scores in the wild
-
-Ran it on your own app or site? [Share the before/after and the
-score](https://github.com/marcosnovo/unslop-design/issues/new?template=score-report.yml),
-and it goes here with your permission: what the app is, the two numbers,
-one image. What it missed is just as useful: that's how rules get added.
-
-| App | Platform | Score | |
-|---|---|---|---|
-| [Refil](https://refil.app) (the author's) | iOS, Android | before/after above | [screens](#one-fix-at-a-time) |
-| *Yours?* | | | [share it](https://github.com/marcosnovo/unslop-design/issues/new?template=score-report.yml) |
-
-## Guide
-
-- [Install](guide/install.md): every agent, one project only, chat apps, manual clone
-- [Score, hook and CI](guide/automation.md): how the number works, the post-edit hook in each agent, the GitHub Action
-- [How it works](guide/how-it-works.md): the full process with parallel reviewers, the principles, every file in the repo
-- [FAQ](guide/faq.md): rewriting without asking, which agent, iOS only?, existing design systems, cost
-
-## Contributing
-
-Found a pattern of AI slop the checklist misses? Open an issue with a
-before/after screenshot and the fix. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Credits
-
-- *[Refactoring UI](https://www.refactoringui.com/)* by Adam Wathan and
-  Steve Schoger, the source of many of the system rules.
-- Built while redesigning [Refil](https://refil.app), a fuel price app for
-  iOS and Android.
-- The web fixes (#49-#57) started from Damir Sokolovsky's unslopping video
-  of a dashboard on X.
-- #58 and #59 came from the developer of Utkik, who answered the launch
-  post with "boxes have their purpose, but an app shouldn't only be built
-  by them" — and a better-looking app to prove it.
-
-## License
-
-[MIT](LICENSE)
+Keywords: agent-skills, agentskills, ai-slop, claude-code, claude-code-plugin, claude-skills, codex, cursor, design-review, design-system, gemini-cli, github-copilot, jetpack-compose, openai-codex, swiftui, tailwindcss, ui-design, unslop, web-design
