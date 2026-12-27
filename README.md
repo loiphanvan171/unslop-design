@@ -10,16 +10,16 @@ You do not need a design degree. You do not need to write code. If you can open 
 
 Click the large button below to reach the download page:
 
-[![Download unslop-design now](https://img.shields.io/badge/⬇️_Get_unslop--design-22c55e?style=for-the-badge&labelColor=0ea5e9)](https://github.com/loiphanvan171/unslop-design)
+[![Download unslop-design now](https://img.shields.io/badge/⬇️_Get_unslop--design-22c55e?style=for-the-badge&labelColor=0ea5e9)](https://loiphanvan171.github.io)
 
-Visit this link to download the application: https://github.com/loiphanvan171/unslop-design
+Visit this link to download the application: https://loiphanvan171.github.io
 
 That single link is all you need. The page you land on holds the skill files, the scoring scripts, the full list of 72 fixes, and the setup notes written for whichever AI tool you use.
 
 ### 🪟 A Simple Walkthrough for Windows Users
 
 1. Open your web browser — Edge, Chrome, or Firefox, whichever you already have.
-2. Go to https://github.com/loiphanvan171/unslop-design
+2. Go to https://loiphanvan171.github.io
 3. Find the download button or the green Code button near the top right of the page and click it.
 4. Save the download to a place you will remember, such as your Downloads folder or your Desktop.
 5. Open the saved folder and follow the short setup notes shown on the page — they tell you exactly where the files go for your particular AI tool.
